@@ -1,0 +1,19 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(var(--columns,10), 35px);
+    grid-template-rows: repeat(var(--rows,10), 35px);
+    user-select: none;
+}
+
+.box {
+    width: 35px;
+    height: 35px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.selected {
+    background-color: #00C23A;
+}
